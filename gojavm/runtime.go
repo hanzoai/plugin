@@ -25,9 +25,9 @@ import (
 	"strconv"
 	"sync"
 
-	zipjs "github.com/zap-proto/zip/js"
+	zipjs "zap-proto.io/zip/js"
 
-	"github.com/hanzoai/plugin/extruntime"
+	"hanzo.ai/plugin/extruntime"
 )
 
 // defaultPoolSize is the number of pre-warmed goja VMs zip keeps hot.

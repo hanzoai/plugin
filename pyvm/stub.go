@@ -15,7 +15,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/hanzoai/plugin/extruntime"
+	"hanzo.ai/plugin/extruntime"
 )
 
 // NewRuntime returns a CPython-shaped runtime that errors at Load time

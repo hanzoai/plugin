@@ -8,8 +8,8 @@ import (
 	"sort"
 	"testing"
 
-	"github.com/hanzoai/plugin/extruntime"
-	"github.com/hanzoai/plugin/gojavm"
+	"hanzo.ai/plugin/extruntime"
+	"hanzo.ai/plugin/gojavm"
 )
 
 // fakeRuntime is a no-op runtime used to verify the loader's

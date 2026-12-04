@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/plugin/extruntime"
-	"github.com/hanzoai/plugin/wasmvm"
+	"hanzo.ai/plugin/extruntime"
+	"hanzo.ai/plugin/wasmvm"
 )
 
 // fixturesDir resolves the shared extbench fixtures path. Each test

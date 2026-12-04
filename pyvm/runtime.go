@@ -49,7 +49,7 @@ import (
 	"sync"
 	"unsafe"
 
-	"github.com/hanzoai/plugin/extruntime"
+	"hanzo.ai/plugin/extruntime"
 )
 
 // Defaults — tuned for short-lived per-request Python hooks.

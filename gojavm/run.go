@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/hanzoai/plugin/extruntime"
+	"hanzo.ai/plugin/extruntime"
 )
 
 // The JS backend for functions: source handed over at call time, run on the one

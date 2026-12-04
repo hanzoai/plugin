@@ -6,9 +6,9 @@ import (
 	"fmt"
 	"sync"
 
-	zipjs "github.com/zap-proto/zip/js"
+	zipjs "zap-proto.io/zip/js"
 
-	"github.com/hanzoai/plugin/extruntime"
+	"hanzo.ai/plugin/extruntime"
 )
 
 // module is one loaded extension. Its (possibly esbuild-bundled) source

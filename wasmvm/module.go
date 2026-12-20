@@ -10,9 +10,9 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"hanzo.ai/plugin/extruntime"
 	"github.com/tetratelabs/wazero"
 	"github.com/tetratelabs/wazero/api"
+	"hanzo.ai/plugin/extruntime"
 )
 
 // Host-guest ABI symbol names. Guests must export these for Invoke to

@@ -16,9 +16,9 @@ import (
 	"fmt"
 	"sync"
 
-	"hanzo.ai/plugin/extruntime"
 	"github.com/tetratelabs/wazero"
 	wasi "github.com/tetratelabs/wazero/imports/wasi_snapshot_preview1"
+	"hanzo.ai/plugin/extruntime"
 )
 
 // NewRuntime returns a Runtime backed by a shared wazero.Runtime.
